@@ -1,0 +1,1792 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "a1-sein-haben",
+      "title": "sein and haben",
+      "titleDe": "sein und haben",
+      "text": [
+        "sein (to be) and haben (to have) are the two most used verbs in German, and both are irregular. Learn all their forms by heart.",
+        "Use sein for who, what, where and how something is. Use haben for possession, and also for hunger, thirst, time and fear: Ich habe Hunger."
+      ],
+      "tables": [
+        {
+          "caption": "Present tense",
+          "head": [
+            "",
+            "sein",
+            "haben"
+          ],
+          "rows": [
+            [
+              "ich",
+              "bin",
+              "habe"
+            ],
+            [
+              "du",
+              "bist",
+              "hast"
+            ],
+            [
+              "er / sie / es",
+              "ist",
+              "hat"
+            ],
+            [
+              "wir",
+              "sind",
+              "haben"
+            ],
+            [
+              "ihr",
+              "seid",
+              "habt"
+            ],
+            [
+              "sie / Sie",
+              "sind",
+              "haben"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich bin neu in München.",
+          "en": "I am new in Munich."
+        },
+        {
+          "de": "Seid ihr aus der Schweiz?",
+          "en": "Are you from Switzerland?"
+        },
+        {
+          "de": "Wir haben heute frei.",
+          "en": "We have the day off today."
+        },
+        {
+          "de": "Sie hat Durst.",
+          "en": "She is thirsty."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich bin Hunger.",
+          "right": "Ich habe Hunger.",
+          "why": "Hunger, thirst and fear go with haben, not sein."
+        },
+        {
+          "wrong": "Ich habe 30 Jahre.",
+          "right": "Ich bin 30 Jahre alt.",
+          "why": "Age uses sein plus alt."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Haben Sie einen Moment Zeit?",
+          "en": "Do you have a moment?"
+        },
+        {
+          "de": "Ich bin dran.",
+          "en": "It's my turn."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-sein-haben-1",
+          "type": "gap",
+          "question": "Mein Bruder ___ 25 Jahre alt.",
+          "answers": [
+            "ist"
+          ],
+          "why": "er/sie/es takes ist, and age uses sein."
+        },
+        {
+          "id": "a1-sein-haben-2",
+          "type": "gap",
+          "question": "___ ihr morgen Zeit?",
+          "answers": [
+            "Habt"
+          ],
+          "why": "ihr takes habt."
+        },
+        {
+          "id": "a1-sein-haben-3",
+          "type": "choice",
+          "question": "Ich ___ großen Durst.",
+          "options": [
+            "habe",
+            "bin",
+            "hat"
+          ],
+          "answer": "habe",
+          "why": "Thirst goes with haben; the ich form is habe."
+        },
+        {
+          "id": "a1-sein-haben-4",
+          "type": "choice",
+          "question": "Frau Novak und Herr Kaya ___ im Büro.",
+          "options": [
+            "sind",
+            "seid",
+            "ist"
+          ],
+          "answer": "sind",
+          "why": "Two people means sie (they), so sind."
+        },
+        {
+          "id": "a1-sein-haben-5",
+          "type": "build",
+          "english": "We are very tired today.",
+          "answers": [
+            "Wir sind heute sehr müde."
+          ],
+          "why": "The verb is in position two, right after wir."
+        },
+        {
+          "id": "a1-sein-haben-6",
+          "type": "build",
+          "english": "Do you have a bicycle?",
+          "answers": [
+            "Hast du ein Fahrrad?"
+          ],
+          "why": "In a yes/no question the verb comes first."
+        }
+      ]
+    },
+    {
+      "id": "a1-present-tense",
+      "title": "Regular verbs in the present",
+      "titleDe": "Präsens: regelmäßige Verben",
+      "text": [
+        "Take the infinitive (wohnen), drop -en and add the ending for the person: ich wohne, du wohnst.",
+        "If the stem ends in -t or -d, add an extra e before -st and -t: du arbeitest, er arbeitet. German has one present tense, so Ich arbeite means both I work and I am working."
+      ],
+      "tables": [
+        {
+          "caption": "Endings",
+          "head": [
+            "",
+            "wohnen",
+            "arbeiten"
+          ],
+          "rows": [
+            [
+              "ich",
+              "wohne",
+              "arbeite"
+            ],
+            [
+              "du",
+              "wohnst",
+              "arbeitest"
+            ],
+            [
+              "er / sie / es",
+              "wohnt",
+              "arbeitet"
+            ],
+            [
+              "wir",
+              "wohnen",
+              "arbeiten"
+            ],
+            [
+              "ihr",
+              "wohnt",
+              "arbeitet"
+            ],
+            [
+              "sie / Sie",
+              "wohnen",
+              "arbeiten"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich lerne jeden Abend Deutsch.",
+          "en": "I learn German every evening."
+        },
+        {
+          "de": "Er arbeitet bei der Post.",
+          "en": "He works at the post office."
+        },
+        {
+          "de": "Wohnst du allein?",
+          "en": "Do you live alone?"
+        },
+        {
+          "de": "Wir kochen gerade.",
+          "en": "We are cooking right now."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich bin lernen Deutsch.",
+          "right": "Ich lerne Deutsch.",
+          "why": "There is no extra form for I am learning."
+        },
+        {
+          "wrong": "Er arbeitt hier.",
+          "right": "Er arbeitet hier.",
+          "why": "After -t and -d you need an extra e."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Woher kommen Sie?",
+          "en": "Where are you from?"
+        },
+        {
+          "de": "Ich komme aus ...",
+          "en": "I come from ..."
+        },
+        {
+          "de": "Ich wohne in ...",
+          "en": "I live in ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-present-tense-1",
+          "type": "gap",
+          "question": "Du ___ sehr gut Gitarre. (spielen)",
+          "answers": [
+            "spielst"
+          ],
+          "why": "The du ending is -st."
+        },
+        {
+          "id": "a1-present-tense-2",
+          "type": "gap",
+          "question": "Meine Schwester ___ in einer Bank. (arbeiten)",
+          "answers": [
+            "arbeitet"
+          ],
+          "why": "The stem ends in -t, so you add -et."
+        },
+        {
+          "id": "a1-present-tense-3",
+          "type": "choice",
+          "question": "___ ihr auch in Köln?",
+          "options": [
+            "Wohnt",
+            "Wohnst",
+            "Wohnen"
+          ],
+          "answer": "Wohnt",
+          "why": "The ihr ending is -t."
+        },
+        {
+          "id": "a1-present-tense-4",
+          "type": "choice",
+          "question": "I am drinking tea.",
+          "options": [
+            "Ich trinke Tee.",
+            "Ich bin trinken Tee.",
+            "Ich bin Tee trinke."
+          ],
+          "answer": "Ich trinke Tee.",
+          "why": "German uses the simple present for actions happening now."
+        },
+        {
+          "id": "a1-present-tense-5",
+          "type": "build",
+          "english": "We have been learning German for three months.",
+          "answers": [
+            "Wir lernen seit drei Monaten Deutsch."
+          ],
+          "why": "seit plus the present tense: the action is still going on."
+        },
+        {
+          "id": "a1-present-tense-6",
+          "type": "build",
+          "english": "The children are playing in the garden.",
+          "answers": [
+            "Die Kinder spielen im Garten."
+          ],
+          "why": "Plural subject, so the verb ends in -en."
+        }
+      ]
+    },
+    {
+      "id": "a1-vowel-change",
+      "title": "Verbs with a vowel change",
+      "titleDe": "Verben mit Vokalwechsel",
+      "text": [
+        "Some common verbs change their vowel, but only in the du and er/sie/es forms. The other forms are regular.",
+        "The three patterns are a to ä (fahren), e to i (essen) and e to ie (lesen). You have to learn which verbs do this, so always learn the er form with the verb."
+      ],
+      "tables": [
+        {
+          "caption": "Three patterns",
+          "head": [
+            "",
+            "fahren",
+            "essen",
+            "lesen"
+          ],
+          "rows": [
+            [
+              "ich",
+              "fahre",
+              "esse",
+              "lese"
+            ],
+            [
+              "du",
+              "fährst",
+              "isst",
+              "liest"
+            ],
+            [
+              "er / sie / es",
+              "fährt",
+              "isst",
+              "liest"
+            ],
+            [
+              "wir",
+              "fahren",
+              "essen",
+              "lesen"
+            ],
+            [
+              "ihr",
+              "fahrt",
+              "esst",
+              "lest"
+            ],
+            [
+              "sie / Sie",
+              "fahren",
+              "essen",
+              "lesen"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Fährst du mit dem Bus?",
+          "en": "Are you going by bus?"
+        },
+        {
+          "de": "Sie liest ein spannendes Buch.",
+          "en": "She is reading an exciting book."
+        },
+        {
+          "de": "Mein Sohn isst keinen Fisch.",
+          "en": "My son doesn't eat fish."
+        },
+        {
+          "de": "Er spricht Türkisch und Deutsch.",
+          "en": "He speaks Turkish and German."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Er fahrt nach Bonn.",
+          "right": "Er fährt nach Bonn.",
+          "why": "er/sie/es needs the umlaut."
+        },
+        {
+          "wrong": "Ihr esst, aber ihr liest nicht.",
+          "right": "Ihr esst, aber ihr lest nicht.",
+          "why": "ihr never changes the vowel."
+        }
+      ],
+      "phrases": [],
+      "exercises": [
+        {
+          "id": "a1-vowel-change-1",
+          "type": "gap",
+          "question": "Er ___ jeden Morgen Zeitung. (lesen)",
+          "answers": [
+            "liest"
+          ],
+          "why": "e changes to ie: er liest."
+        },
+        {
+          "id": "a1-vowel-change-2",
+          "type": "gap",
+          "question": "___ du gern Pizza? (essen)",
+          "answers": [
+            "Isst"
+          ],
+          "why": "e changes to i: du isst."
+        },
+        {
+          "id": "a1-vowel-change-3",
+          "type": "choice",
+          "question": "Lena ___ bis neun Uhr.",
+          "options": [
+            "schläft",
+            "schlaft",
+            "schlafen"
+          ],
+          "answer": "schläft",
+          "why": "schlafen changes a to ä for er/sie/es."
+        },
+        {
+          "id": "a1-vowel-change-4",
+          "type": "choice",
+          "question": "Ihr ___ sehr schnell!",
+          "options": [
+            "fahrt",
+            "fährt",
+            "fährst"
+          ],
+          "answer": "fahrt",
+          "why": "ihr keeps the normal vowel."
+        },
+        {
+          "id": "a1-vowel-change-5",
+          "type": "build",
+          "english": "My daughter speaks three languages.",
+          "answers": [
+            "Meine Tochter spricht drei Sprachen."
+          ],
+          "why": "sprechen changes e to i: sie spricht."
+        },
+        {
+          "id": "a1-vowel-change-6",
+          "type": "build",
+          "english": "Are you taking the train at eight?",
+          "answers": [
+            "Nimmst du den Zug um acht?"
+          ],
+          "why": "nehmen is irregular: du nimmst."
+        }
+      ]
+    },
+    {
+      "id": "a1-articles",
+      "title": "der, die, das and ein, eine",
+      "titleDe": "Bestimmter und unbestimmter Artikel",
+      "text": [
+        "Every German noun has a gender: masculine (der), feminine (die) or neuter (das). The gender often has nothing to do with meaning, so learn the article together with the noun.",
+        "Use ein or eine when you mention something for the first time, and der, die, das when it is already known. In the plural the article is always die, and ein has no plural.",
+        "Some endings help: -ung, -heit, -keit and -in are feminine, -chen is neuter, and -er for people is usually masculine."
+      ],
+      "tables": [
+        {
+          "caption": "Nominative",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural"
+          ],
+          "rows": [
+            [
+              "the",
+              "der Tisch",
+              "die Lampe",
+              "das Bett",
+              "die Stühle"
+            ],
+            [
+              "a",
+              "ein Tisch",
+              "eine Lampe",
+              "ein Bett",
+              "Stühle"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das ist ein Tisch. Der Tisch ist neu.",
+          "en": "This is a table. The table is new."
+        },
+        {
+          "de": "Eine Frau wartet draußen.",
+          "en": "A woman is waiting outside."
+        },
+        {
+          "de": "Das Mädchen heißt Clara.",
+          "en": "The girl is called Clara."
+        },
+        {
+          "de": "Die Wohnung ist hell.",
+          "en": "The flat is bright."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Die Mädchen ist nett.",
+          "right": "Das Mädchen ist nett.",
+          "why": "-chen always makes a noun neuter."
+        },
+        {
+          "wrong": "Das sind eine Stühle.",
+          "right": "Das sind Stühle.",
+          "why": "ein has no plural form."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Was ist das?",
+          "en": "What is this?"
+        },
+        {
+          "de": "Wie heißt das auf Deutsch?",
+          "en": "What is that called in German?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-articles-1",
+          "type": "gap",
+          "question": "Das ist ___ Lampe. (a)",
+          "answers": [
+            "eine"
+          ],
+          "why": "Lampe is feminine: eine."
+        },
+        {
+          "id": "a1-articles-2",
+          "type": "gap",
+          "question": "___ Zeitung liegt auf dem Tisch. (the)",
+          "answers": [
+            "Die"
+          ],
+          "why": "Nouns ending in -ung are feminine: die."
+        },
+        {
+          "id": "a1-articles-3",
+          "type": "choice",
+          "question": "___ Brötchen ist frisch.",
+          "options": [
+            "Das",
+            "Der",
+            "Den"
+          ],
+          "answer": "Das",
+          "why": "Nouns ending in -chen are neuter: das."
+        },
+        {
+          "id": "a1-articles-4",
+          "type": "choice",
+          "question": "Dort steht ein Auto. ___ Auto ist rot.",
+          "options": [
+            "Das",
+            "Ein",
+            "Die"
+          ],
+          "answer": "Das",
+          "why": "The car is now known, so you use the definite article: das Auto."
+        },
+        {
+          "id": "a1-articles-5",
+          "type": "build",
+          "english": "The wardrobe is old but beautiful.",
+          "answers": [
+            "Der Schrank ist alt, aber schön."
+          ],
+          "why": "Schrank is masculine: der."
+        },
+        {
+          "id": "a1-articles-6",
+          "type": "build",
+          "english": "Is that a bank or a hotel?",
+          "answers": [
+            "Ist das eine Bank oder ein Hotel?"
+          ],
+          "why": "eine Bank (feminine), ein Hotel (neuter)."
+        }
+      ]
+    },
+    {
+      "id": "a1-plural",
+      "title": "Making plurals",
+      "titleDe": "Plural der Nomen",
+      "text": [
+        "German has several plural endings, so learn each noun with its plural. The article is always die.",
+        "A few patterns help. Most feminine nouns add -n or -en. Many masculine nouns add -e, often with an umlaut. Nouns ending in -er, -en or -el usually stay the same. Words from other languages often add -s."
+      ],
+      "tables": [
+        {
+          "caption": "Common patterns",
+          "head": [
+            "Ending",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "-e / umlaut + -e",
+              "der Tag, der Zug",
+              "die Tage, die Züge"
+            ],
+            [
+              "-n / -en",
+              "die Lampe, die Wohnung",
+              "die Lampen, die Wohnungen"
+            ],
+            [
+              "-er / umlaut + -er",
+              "das Kind, das Buch",
+              "die Kinder, die Bücher"
+            ],
+            [
+              "no ending",
+              "das Zimmer",
+              "die Zimmer"
+            ],
+            [
+              "-s",
+              "das Hotel",
+              "die Hotels"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Kinder brauchen neue Schuhe.",
+          "en": "The children need new shoes."
+        },
+        {
+          "de": "In der Straße stehen viele Autos.",
+          "en": "There are many cars in the street."
+        },
+        {
+          "de": "Ich kaufe zwei Brötchen und drei Äpfel.",
+          "en": "I am buying two rolls and three apples."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "zwei Kindern",
+          "right": "zwei Kinder",
+          "why": "The basic plural is Kinder. The -n only appears in the dative."
+        },
+        {
+          "wrong": "drei Zimmers",
+          "right": "drei Zimmer",
+          "why": "Nouns ending in -er usually have no plural ending."
+        }
+      ],
+      "phrases": [],
+      "exercises": [
+        {
+          "id": "a1-plural-1",
+          "type": "gap",
+          "question": "Wir haben zwei ___. (Kind)",
+          "answers": [
+            "Kinder"
+          ],
+          "why": "das Kind, die Kinder."
+        },
+        {
+          "id": "a1-plural-2",
+          "type": "gap",
+          "question": "Die ___ sind teuer. (Wohnung)",
+          "answers": [
+            "Wohnungen"
+          ],
+          "why": "Nouns ending in -ung add -en."
+        },
+        {
+          "id": "a1-plural-3",
+          "type": "choice",
+          "question": "der Zug: die ___",
+          "options": [
+            "Züge",
+            "Zugen",
+            "Zugs"
+          ],
+          "answer": "Züge",
+          "why": "Umlaut plus -e."
+        },
+        {
+          "id": "a1-plural-4",
+          "type": "choice",
+          "question": "Which word stays the same in the plural?",
+          "options": [
+            "das Fenster",
+            "der Tisch",
+            "die Tasche"
+          ],
+          "answer": "das Fenster",
+          "why": "Nouns ending in -er often do not change: die Fenster."
+        },
+        {
+          "id": "a1-plural-5",
+          "type": "build",
+          "english": "The books are on the chairs.",
+          "answers": [
+            "Die Bücher liegen auf den Stühlen."
+          ],
+          "why": "das Buch, die Bücher: umlaut plus -er."
+        },
+        {
+          "id": "a1-plural-6",
+          "type": "build",
+          "english": "There are no buses running here.",
+          "answers": [
+            "Hier fahren keine Busse."
+          ],
+          "why": "der Bus, die Busse, with double s."
+        }
+      ]
+    },
+    {
+      "id": "a1-word-order",
+      "title": "Word order and questions",
+      "titleDe": "Satzstellung und Fragen",
+      "text": [
+        "In a normal German sentence the verb is always in position two. Position one can be the subject, a time or a place. If it isn't the subject, the subject moves behind the verb.",
+        "In yes/no questions the verb comes first. In questions with a question word (wer, was, wo, wann, wie, warum) the question word is first and the verb second."
+      ],
+      "tables": [
+        {
+          "caption": "Positions",
+          "head": [
+            "1",
+            "2 (verb)",
+            "rest"
+          ],
+          "rows": [
+            [
+              "Ich",
+              "gehe",
+              "heute ins Kino."
+            ],
+            [
+              "Heute",
+              "gehe",
+              "ich ins Kino."
+            ],
+            [
+              "Wann",
+              "gehst",
+              "du ins Kino?"
+            ],
+            [
+              "Gehst",
+              "du",
+              "heute ins Kino?"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Morgen kommt meine Schwester.",
+          "en": "My sister is coming tomorrow."
+        },
+        {
+          "de": "Wo wohnen deine Eltern?",
+          "en": "Where do your parents live?"
+        },
+        {
+          "de": "Trinkst du Kaffee?",
+          "en": "Do you drink coffee?"
+        },
+        {
+          "de": "Am Montag habe ich einen Termin.",
+          "en": "I have an appointment on Monday."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Heute ich gehe ins Kino.",
+          "right": "Heute gehe ich ins Kino.",
+          "why": "The verb must be in position two."
+        },
+        {
+          "wrong": "Wo du wohnst?",
+          "right": "Wo wohnst du?",
+          "why": "After the question word comes the verb."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Können Sie das bitte wiederholen?",
+          "en": "Could you repeat that, please?"
+        },
+        {
+          "de": "Wie bitte?",
+          "en": "Pardon?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-word-order-1",
+          "type": "gap",
+          "question": "___ wohnst du? – In Leipzig.",
+          "answers": [
+            "Wo"
+          ],
+          "why": "The answer is a place, so you ask wo."
+        },
+        {
+          "id": "a1-word-order-2",
+          "type": "gap",
+          "question": "___ kommt der Zug? – Um neun.",
+          "answers": [
+            "Wann"
+          ],
+          "why": "The answer is a time, so you ask wann."
+        },
+        {
+          "id": "a1-word-order-3",
+          "type": "choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "Am Abend lese ich.",
+            "Am Abend ich lese.",
+            "Ich am Abend lese."
+          ],
+          "answer": "Am Abend lese ich.",
+          "why": "The time is in position one, so the verb follows at once."
+        },
+        {
+          "id": "a1-word-order-4",
+          "type": "choice",
+          "question": "Which is a correct yes/no question?",
+          "options": [
+            "Kommst du aus Polen?",
+            "Du aus Polen kommst?",
+            "Aus Polen du kommst?"
+          ],
+          "answer": "Kommst du aus Polen?",
+          "why": "In a yes/no question the verb comes first."
+        },
+        {
+          "id": "a1-word-order-5",
+          "type": "build",
+          "english": "On Sunday we are visiting our grandma.",
+          "answers": [
+            "Am Sonntag besuchen wir unsere Oma.",
+            "Wir besuchen am Sonntag unsere Oma."
+          ],
+          "why": "The time comes first, then the verb, then the subject."
+        },
+        {
+          "id": "a1-word-order-6",
+          "type": "build",
+          "english": "Why are you learning German?",
+          "answers": [
+            "Warum lernst du Deutsch?"
+          ],
+          "why": "Question word first, verb second."
+        }
+      ]
+    },
+    {
+      "id": "a1-negation",
+      "title": "nicht and kein",
+      "titleDe": "Verneinung mit nicht und kein",
+      "text": [
+        "Use kein to negate a noun that has ein or no article. kein takes the same endings as ein, and in the plural it is keine.",
+        "Use nicht for everything else: verbs, adjectives, names, places and nouns with der, die, das or mein. nicht often stands at the end, but before adjectives and places."
+      ],
+      "tables": [
+        {
+          "caption": "kein",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "kein",
+              "keine",
+              "kein",
+              "keine"
+            ],
+            [
+              "Accusative",
+              "keinen",
+              "keine",
+              "kein",
+              "keine"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich habe keine Zeit.",
+          "en": "I have no time."
+        },
+        {
+          "de": "Das ist nicht teuer.",
+          "en": "That is not expensive."
+        },
+        {
+          "de": "Wir haben keinen Balkon.",
+          "en": "We don't have a balcony."
+        },
+        {
+          "de": "Er kommt heute nicht.",
+          "en": "He is not coming today."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich habe nicht Auto.",
+          "right": "Ich habe kein Auto.",
+          "why": "A noun with ein or no article needs kein."
+        },
+        {
+          "wrong": "Ich nicht arbeite heute.",
+          "right": "Ich arbeite heute nicht.",
+          "why": "nicht never stands between the subject and the verb."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das weiß ich leider nicht.",
+          "en": "I'm afraid I don't know."
+        },
+        {
+          "de": "Kein Problem!",
+          "en": "No problem!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-negation-1",
+          "type": "gap",
+          "question": "Ich trinke ___ Milch. (no)",
+          "answers": [
+            "keine"
+          ],
+          "why": "Milch is feminine and has no article: keine."
+        },
+        {
+          "id": "a1-negation-2",
+          "type": "gap",
+          "question": "Das Hotel ist ___ schön. (not)",
+          "answers": [
+            "nicht"
+          ],
+          "why": "Adjectives are negated with nicht."
+        },
+        {
+          "id": "a1-negation-3",
+          "type": "choice",
+          "question": "Haben Sie Geschwister? – Nein, ich habe ___ Geschwister.",
+          "options": [
+            "keine",
+            "nicht",
+            "kein"
+          ],
+          "answer": "keine",
+          "why": "Plural noun without an article: keine."
+        },
+        {
+          "id": "a1-negation-4",
+          "type": "choice",
+          "question": "Ist das dein Koffer? – Nein, das ist ___ mein Koffer.",
+          "options": [
+            "nicht",
+            "kein",
+            "keinen"
+          ],
+          "answer": "nicht",
+          "why": "With mein you use nicht."
+        },
+        {
+          "id": "a1-negation-5",
+          "type": "build",
+          "english": "I don't understand the word.",
+          "answers": [
+            "Ich verstehe das Wort nicht."
+          ],
+          "why": "nicht negates the whole sentence and stands at the end."
+        },
+        {
+          "id": "a1-negation-6",
+          "type": "build",
+          "english": "We have no lessons today.",
+          "answers": [
+            "Wir haben heute keinen Unterricht."
+          ],
+          "why": "Unterricht is masculine and the object: keinen."
+        }
+      ]
+    },
+    {
+      "id": "a1-accusative",
+      "title": "The accusative",
+      "titleDe": "Der Akkusativ",
+      "text": [
+        "The subject of a sentence is in the nominative. The direct object, the thing you see, have, buy or need, is in the accusative.",
+        "Only the masculine changes: der becomes den, and ein becomes einen. Feminine, neuter and plural stay the same.",
+        "The prepositions für, ohne, durch, gegen and um always take the accusative."
+      ],
+      "tables": [
+        {
+          "caption": "Articles",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "der / ein",
+              "die / eine",
+              "das / ein",
+              "die / –"
+            ],
+            [
+              "Accusative",
+              "den / einen",
+              "die / eine",
+              "das / ein",
+              "die / –"
+            ]
+          ]
+        },
+        {
+          "caption": "Pronouns",
+          "head": [
+            "Nominative",
+            "Accusative"
+          ],
+          "rows": [
+            [
+              "ich, du",
+              "mich, dich"
+            ],
+            [
+              "er, sie, es",
+              "ihn, sie, es"
+            ],
+            [
+              "wir, ihr",
+              "uns, euch"
+            ],
+            [
+              "sie / Sie",
+              "sie / Sie"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich kaufe den blauen Mantel.",
+          "en": "I am buying the blue coat."
+        },
+        {
+          "de": "Hast du einen Stift?",
+          "en": "Do you have a pen?"
+        },
+        {
+          "de": "Das Geschenk ist für dich.",
+          "en": "The present is for you."
+        },
+        {
+          "de": "Siehst du ihn?",
+          "en": "Can you see him?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich habe ein Hund.",
+          "right": "Ich habe einen Hund.",
+          "why": "Hund is masculine and the object: einen."
+        },
+        {
+          "wrong": "Das ist einen Tisch.",
+          "right": "Das ist ein Tisch.",
+          "why": "After sein you use the nominative."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich hätte gern einen Kaffee.",
+          "en": "I'd like a coffee, please."
+        },
+        {
+          "de": "Ich nehme den Salat.",
+          "en": "I'll have the salad."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-accusative-1",
+          "type": "gap",
+          "question": "Ich suche ___ Schlüssel. (the)",
+          "answers": [
+            "den"
+          ],
+          "why": "Schlüssel is masculine and the direct object: den."
+        },
+        {
+          "id": "a1-accusative-2",
+          "type": "gap",
+          "question": "Wir brauchen ___ Tisch. (a)",
+          "answers": [
+            "einen"
+          ],
+          "why": "Masculine accusative: einen."
+        },
+        {
+          "id": "a1-accusative-3",
+          "type": "choice",
+          "question": "Der Kuchen ist für ___.",
+          "options": [
+            "dich",
+            "du",
+            "dir"
+          ],
+          "answer": "dich",
+          "why": "für always takes the accusative: dich."
+        },
+        {
+          "id": "a1-accusative-4",
+          "type": "choice",
+          "question": "Kennst du Herrn Wolf? – Ja, ich kenne ___.",
+          "options": [
+            "ihn",
+            "er",
+            "ihm"
+          ],
+          "answer": "ihn",
+          "why": "er becomes ihn in the accusative."
+        },
+        {
+          "id": "a1-accusative-5",
+          "type": "build",
+          "english": "I would like a tea without sugar.",
+          "answers": [
+            "Ich möchte einen Tee ohne Zucker."
+          ],
+          "why": "Tee is masculine and the object: einen Tee."
+        },
+        {
+          "id": "a1-accusative-6",
+          "type": "build",
+          "english": "She is buying the dress and the shoes.",
+          "answers": [
+            "Sie kauft das Kleid und die Schuhe.",
+            "Sie kauft die Schuhe und das Kleid."
+          ],
+          "why": "Neuter and plural do not change in the accusative."
+        }
+      ]
+    },
+    {
+      "id": "a1-possessives",
+      "title": "my, your, his, her",
+      "titleDe": "Possessivartikel",
+      "text": [
+        "Possessive words show who something belongs to. Choose the word by the owner: mein (my), dein (your), sein (his/its), ihr (her/their).",
+        "Then choose the ending by the noun that follows. The endings are the same as for ein and kein: mein Bruder, meine Schwester, meinen Bruder."
+      ],
+      "tables": [
+        {
+          "caption": "Who owns it?",
+          "head": [
+            "Person",
+            "Possessive",
+            "Person",
+            "Possessive"
+          ],
+          "rows": [
+            [
+              "ich",
+              "mein",
+              "wir",
+              "unser"
+            ],
+            [
+              "du",
+              "dein",
+              "ihr",
+              "euer"
+            ],
+            [
+              "er / es",
+              "sein",
+              "sie (they)",
+              "ihr"
+            ],
+            [
+              "sie (she)",
+              "ihr",
+              "Sie",
+              "Ihr"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Brille liegt im Auto.",
+          "en": "My glasses are in the car."
+        },
+        {
+          "de": "Anna sucht ihren Schlüssel.",
+          "en": "Anna is looking for her key."
+        },
+        {
+          "de": "Paul ruft seine Mutter an.",
+          "en": "Paul is calling his mother."
+        },
+        {
+          "de": "Ist das Ihre Jacke?",
+          "en": "Is that your jacket?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Anna und sein Bruder",
+          "right": "Anna und ihr Bruder",
+          "why": "For a female owner use ihr."
+        },
+        {
+          "wrong": "Das ist mein Tasche.",
+          "right": "Das ist meine Tasche.",
+          "why": "Tasche is feminine, so add -e."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie ist Ihre Telefonnummer?",
+          "en": "What is your phone number?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-possessives-1",
+          "type": "gap",
+          "question": "Ich besuche ___ Eltern. (my)",
+          "answers": [
+            "meine"
+          ],
+          "why": "Plural noun: meine."
+        },
+        {
+          "id": "a1-possessives-2",
+          "type": "gap",
+          "question": "Thomas liebt ___ Hund. (his)",
+          "answers": [
+            "seinen"
+          ],
+          "why": "Masculine accusative: seinen."
+        },
+        {
+          "id": "a1-possessives-3",
+          "type": "choice",
+          "question": "Frau Demir fährt mit ___ eigenen Auto.",
+          "options": [
+            "ihrem",
+            "seinem",
+            "ihre"
+          ],
+          "answer": "ihrem",
+          "why": "The owner is a woman: ihr. After mit it takes the ending -em."
+        },
+        {
+          "id": "a1-possessives-4",
+          "type": "choice",
+          "question": "Wir verkaufen ___ Haus.",
+          "options": [
+            "unser",
+            "unsere",
+            "unseren"
+          ],
+          "answer": "unser",
+          "why": "Haus is neuter, so there is no ending."
+        },
+        {
+          "id": "a1-possessives-5",
+          "type": "build",
+          "english": "My father and his sister live in Graz.",
+          "answers": [
+            "Mein Vater und seine Schwester wohnen in Graz."
+          ],
+          "why": "The owner is male (sein) and Schwester is feminine (-e)."
+        },
+        {
+          "id": "a1-possessives-6",
+          "type": "build",
+          "english": "Where is your classroom?",
+          "answers": [
+            "Wo ist euer Klassenzimmer?"
+          ],
+          "why": "The owner is ihr (you all): euer."
+        }
+      ]
+    },
+    {
+      "id": "a1-modal-verbs",
+      "title": "Modal verbs",
+      "titleDe": "Modalverben",
+      "text": [
+        "Modal verbs say what you can, must, want to or may do. The modal verb is in position two and the second verb goes to the end of the sentence in the infinitive.",
+        "The ich and er forms are the same and have no ending: ich kann, er kann. Use möchte for polite wishes and will for strong ones."
+      ],
+      "tables": [
+        {
+          "caption": "Present tense",
+          "head": [
+            "",
+            "können",
+            "müssen",
+            "wollen",
+            "dürfen",
+            "möchten"
+          ],
+          "rows": [
+            [
+              "ich",
+              "kann",
+              "muss",
+              "will",
+              "darf",
+              "möchte"
+            ],
+            [
+              "du",
+              "kannst",
+              "musst",
+              "willst",
+              "darfst",
+              "möchtest"
+            ],
+            [
+              "er / sie / es",
+              "kann",
+              "muss",
+              "will",
+              "darf",
+              "möchte"
+            ],
+            [
+              "wir",
+              "können",
+              "müssen",
+              "wollen",
+              "dürfen",
+              "möchten"
+            ],
+            [
+              "ihr",
+              "könnt",
+              "müsst",
+              "wollt",
+              "dürft",
+              "möchtet"
+            ],
+            [
+              "sie / Sie",
+              "können",
+              "müssen",
+              "wollen",
+              "dürfen",
+              "möchten"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich kann heute nicht kommen.",
+          "en": "I can't come today."
+        },
+        {
+          "de": "Du musst die Tabletten nehmen.",
+          "en": "You have to take the tablets."
+        },
+        {
+          "de": "Hier darf man nicht parken.",
+          "en": "You are not allowed to park here."
+        },
+        {
+          "de": "Wir möchten gern zahlen.",
+          "en": "We would like to pay."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich kann sprechen Deutsch.",
+          "right": "Ich kann Deutsch sprechen.",
+          "why": "The second verb goes to the end."
+        },
+        {
+          "wrong": "Er kannt schwimmen.",
+          "right": "Er kann schwimmen.",
+          "why": "er/sie/es has no -t with modal verbs."
+        },
+        {
+          "wrong": "Du musst nicht rauchen. (for: not allowed)",
+          "right": "Du darfst nicht rauchen.",
+          "why": "nicht müssen means you don't have to; nicht dürfen means you mustn't."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Kann ich Ihnen helfen?",
+          "en": "Can I help you?"
+        },
+        {
+          "de": "Darf ich etwas fragen?",
+          "en": "May I ask something?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-modal-verbs-1",
+          "type": "gap",
+          "question": "Meine Oma ___ sehr gut backen. (können)",
+          "answers": [
+            "kann"
+          ],
+          "why": "er/sie/es: kann, without -t."
+        },
+        {
+          "id": "a1-modal-verbs-2",
+          "type": "gap",
+          "question": "Ihr ___ jetzt leise sein. (müssen)",
+          "answers": [
+            "müsst"
+          ],
+          "why": "ihr: müsst."
+        },
+        {
+          "id": "a1-modal-verbs-3",
+          "type": "choice",
+          "question": "Im Kino ___ man nicht telefonieren. (It is forbidden.)",
+          "options": [
+            "darf",
+            "muss",
+            "möchte"
+          ],
+          "answer": "darf",
+          "why": "Something is not allowed: nicht dürfen."
+        },
+        {
+          "id": "a1-modal-verbs-4",
+          "type": "choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "Ich will heute Fußball spielen.",
+            "Ich will spielen heute Fußball.",
+            "Ich heute will Fußball spielen."
+          ],
+          "answer": "Ich will heute Fußball spielen.",
+          "why": "Modal verb in position two, infinitive at the end."
+        },
+        {
+          "id": "a1-modal-verbs-5",
+          "type": "build",
+          "english": "Would you like something else to drink?",
+          "answers": [
+            "Möchten Sie noch etwas trinken?"
+          ],
+          "why": "Verb first in the question, infinitive at the end."
+        },
+        {
+          "id": "a1-modal-verbs-6",
+          "type": "build",
+          "english": "I have to get up early tomorrow.",
+          "answers": [
+            "Ich muss morgen früh aufstehen."
+          ],
+          "why": "With a modal verb, aufstehen stays in one piece at the end."
+        }
+      ]
+    },
+    {
+      "id": "a1-separable-verbs",
+      "title": "Separable verbs",
+      "titleDe": "Trennbare Verben",
+      "text": [
+        "Many verbs have a prefix that splits off: aufstehen, anrufen, einkaufen. In a main clause the verb is in position two and the prefix goes to the very end.",
+        "With a modal verb the parts stay together at the end. The prefixes be-, ge-, er-, ver-, zer-, ent- and emp- never split off.",
+        "You can hear the difference: separable verbs are stressed on the prefix."
+      ],
+      "tables": [
+        {
+          "caption": "Where does the prefix go?",
+          "head": [
+            "1",
+            "2",
+            "middle",
+            "end"
+          ],
+          "rows": [
+            [
+              "Ich",
+              "stehe",
+              "um sieben Uhr",
+              "auf."
+            ],
+            [
+              "Wann",
+              "rufst",
+              "du deine Mutter",
+              "an?"
+            ],
+            [
+              "Ich",
+              "muss",
+              "um sieben Uhr",
+              "aufstehen."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Film fängt um acht Uhr an.",
+          "en": "The film starts at eight."
+        },
+        {
+          "de": "Wir kaufen auf dem Markt ein.",
+          "en": "We shop at the market."
+        },
+        {
+          "de": "Mach bitte das Fenster zu!",
+          "en": "Please close the window!"
+        },
+        {
+          "de": "Kannst du mich abholen?",
+          "en": "Can you pick me up?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich aufstehe um sechs.",
+          "right": "Ich stehe um sechs auf.",
+          "why": "The prefix goes to the end."
+        },
+        {
+          "wrong": "Ich stehe das nicht ver.",
+          "right": "Ich verstehe das nicht.",
+          "why": "ver- never separates."
+        }
+      ],
+      "phrases": [],
+      "exercises": [
+        {
+          "id": "a1-separable-verbs-1",
+          "type": "gap",
+          "question": "Der Zug kommt um elf Uhr ___. (ankommen)",
+          "answers": [
+            "an"
+          ],
+          "why": "The prefix an goes to the end."
+        },
+        {
+          "id": "a1-separable-verbs-2",
+          "type": "gap",
+          "question": "Ich ___ dich heute Abend an. (anrufen)",
+          "answers": [
+            "rufe"
+          ],
+          "why": "The verb part is in position two: ich rufe ... an."
+        },
+        {
+          "id": "a1-separable-verbs-3",
+          "type": "choice",
+          "question": "Which verb is not separable?",
+          "options": [
+            "bezahlen",
+            "einkaufen",
+            "mitkommen"
+          ],
+          "answer": "bezahlen",
+          "why": "be- never separates."
+        },
+        {
+          "id": "a1-separable-verbs-4",
+          "type": "choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "Sie räumt die Küche auf.",
+            "Sie aufräumt die Küche.",
+            "Sie räumt auf die Küche."
+          ],
+          "answer": "Sie räumt die Küche auf.",
+          "why": "Verb in position two, prefix at the very end."
+        },
+        {
+          "id": "a1-separable-verbs-5",
+          "type": "build",
+          "english": "On Saturday I get up late.",
+          "answers": [
+            "Am Samstag stehe ich spät auf.",
+            "Ich stehe am Samstag spät auf."
+          ],
+          "why": "Time, verb, subject, and the prefix at the end."
+        },
+        {
+          "id": "a1-separable-verbs-6",
+          "type": "build",
+          "english": "Are you coming along this evening?",
+          "answers": [
+            "Kommst du heute Abend mit?"
+          ],
+          "why": "mitkommen splits: kommst ... mit."
+        }
+      ]
+    },
+    {
+      "id": "a1-perfekt-basics",
+      "title": "Talking about the past",
+      "titleDe": "Das Perfekt: Einführung",
+      "text": [
+        "In spoken German you normally use the Perfekt for the past. It has two parts: haben or sein in position two, and the past participle at the end.",
+        "Regular verbs form the participle with ge- and -t: gemacht, gekauft. Irregular verbs usually end in -en and may change their vowel: gegessen, getrunken. Verbs ending in -ieren have no ge-: telefoniert.",
+        "Most verbs use haben. Verbs of movement from A to B, such as gehen, fahren and kommen, use sein."
+      ],
+      "tables": [
+        {
+          "caption": "Structure",
+          "head": [
+            "1",
+            "2",
+            "middle",
+            "end"
+          ],
+          "rows": [
+            [
+              "Ich",
+              "habe",
+              "gestern Pizza",
+              "gegessen."
+            ],
+            [
+              "Wir",
+              "sind",
+              "nach Wien",
+              "gefahren."
+            ],
+            [
+              "Hast",
+              "du",
+              "gut",
+              "geschlafen?"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich habe ein neues Handy gekauft.",
+          "en": "I have bought a new phone."
+        },
+        {
+          "de": "Sie ist nach Hause gegangen.",
+          "en": "She has gone home."
+        },
+        {
+          "de": "Was habt ihr am Wochenende gemacht?",
+          "en": "What did you do at the weekend?"
+        },
+        {
+          "de": "Er hat lange telefoniert.",
+          "en": "He was on the phone for a long time."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich habe nach Berlin gefahren.",
+          "right": "Ich bin nach Berlin gefahren.",
+          "why": "Movement from A to B uses sein."
+        },
+        {
+          "wrong": "Ich habe gekauft ein Brot.",
+          "right": "Ich habe ein Brot gekauft.",
+          "why": "The participle goes to the end."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie war dein Wochenende?",
+          "en": "How was your weekend?"
+        },
+        {
+          "de": "Was hast du gestern gemacht?",
+          "en": "What did you do yesterday?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-perfekt-basics-1",
+          "type": "gap",
+          "question": "Wir haben gestern Karten ___. (spielen)",
+          "answers": [
+            "gespielt"
+          ],
+          "why": "Regular verb: ge- plus -t."
+        },
+        {
+          "id": "a1-perfekt-basics-2",
+          "type": "gap",
+          "question": "Ich ___ mit dem Bus gekommen.",
+          "answers": [
+            "bin"
+          ],
+          "why": "kommen is movement, so it uses sein."
+        },
+        {
+          "id": "a1-perfekt-basics-3",
+          "type": "choice",
+          "question": "Hast du schon ___?",
+          "options": [
+            "gegessen",
+            "geesst",
+            "gegesst"
+          ],
+          "answer": "gegessen",
+          "why": "essen is irregular: gegessen."
+        },
+        {
+          "id": "a1-perfekt-basics-4",
+          "type": "choice",
+          "question": "Er ___ den ganzen Tag gearbeitet.",
+          "options": [
+            "hat",
+            "ist",
+            "habt"
+          ],
+          "answer": "hat",
+          "why": "arbeiten uses haben."
+        },
+        {
+          "id": "a1-perfekt-basics-5",
+          "type": "build",
+          "english": "We met friends on Saturday.",
+          "answers": [
+            "Wir haben am Samstag Freunde getroffen.",
+            "Am Samstag haben wir Freunde getroffen."
+          ],
+          "why": "haben in position two, participle at the end."
+        },
+        {
+          "id": "a1-perfekt-basics-6",
+          "type": "build",
+          "english": "When did you go home?",
+          "answers": [
+            "Wann bist du nach Hause gegangen?"
+          ],
+          "why": "gehen uses sein, and the participle is at the end."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+dist
+.vercel
+node_modules
+package-lock.json
+public/audio
+content
+src/shadcn.css
+src/components/ui

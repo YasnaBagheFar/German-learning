@@ -1,0 +1,2083 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "a2-perfekt",
+      "title": "The perfect tense in detail",
+      "titleDe": "Perfekt mit haben und sein",
+      "text": [
+        "Use sein with verbs of movement (fahren, fliegen, laufen), verbs of change (aufwachen, einschlafen, wachsen) and with sein, bleiben and passieren. All other verbs use haben.",
+        "Separable verbs put ge between the prefix and the verb: eingekauft, aufgestanden. Verbs with be-, er-, ver-, ent- and verbs ending in -ieren have no ge: besucht, verstanden, repariert."
+      ],
+      "tables": [
+        {
+          "caption": "Building the participle",
+          "head": [
+            "Type",
+            "Infinitive",
+            "Participle"
+          ],
+          "rows": [
+            [
+              "regular",
+              "lernen",
+              "gelernt"
+            ],
+            [
+              "irregular",
+              "schreiben",
+              "geschrieben"
+            ],
+            [
+              "separable",
+              "abholen",
+              "abgeholt"
+            ],
+            [
+              "be-, ver-, er- ...",
+              "verkaufen",
+              "verkauft"
+            ],
+            [
+              "-ieren",
+              "studieren",
+              "studiert"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich bin heute früh aufgewacht.",
+          "en": "I woke up early today."
+        },
+        {
+          "de": "Sie hat ihren Pass vergessen.",
+          "en": "She has forgotten her passport."
+        },
+        {
+          "de": "Habt ihr schon eingekauft?",
+          "en": "Have you done the shopping yet?"
+        },
+        {
+          "de": "Was ist passiert?",
+          "en": "What happened?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich habe zu Hause geblieben.",
+          "right": "Ich bin zu Hause geblieben.",
+          "why": "bleiben uses sein, even without movement."
+        },
+        {
+          "wrong": "Er hat mich gebesucht.",
+          "right": "Er hat mich besucht.",
+          "why": "No ge- after be-."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Zuerst haben wir ..., dann sind wir ...",
+          "en": "First we ..., then we ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-perfekt-1",
+          "type": "gap",
+          "question": "Gestern ___ ich zu Hause geblieben.",
+          "answers": [
+            "bin"
+          ],
+          "why": "bleiben forms the Perfekt with sein."
+        },
+        {
+          "id": "a2-perfekt-2",
+          "type": "gap",
+          "question": "Der Techniker hat den Drucker ___. (reparieren)",
+          "answers": [
+            "repariert"
+          ],
+          "why": "Verbs ending in -ieren have no ge-."
+        },
+        {
+          "id": "a2-perfekt-3",
+          "type": "choice",
+          "question": "Wann bist du heute ___?",
+          "options": [
+            "aufgestanden",
+            "geaufstanden",
+            "aufstanden"
+          ],
+          "answer": "aufgestanden",
+          "why": "ge goes between the prefix and the verb."
+        },
+        {
+          "id": "a2-perfekt-4",
+          "type": "choice",
+          "question": "Das Baby ___ endlich eingeschlafen.",
+          "options": [
+            "ist",
+            "hat",
+            "wird"
+          ],
+          "answer": "ist",
+          "why": "einschlafen is a change of state: sein."
+        },
+        {
+          "id": "a2-perfekt-5",
+          "type": "build",
+          "english": "We missed the last bus.",
+          "answers": [
+            "Wir haben den letzten Bus verpasst."
+          ],
+          "why": "verpassen uses haben and has no ge-."
+        },
+        {
+          "id": "a2-perfekt-6",
+          "type": "build",
+          "english": "I moved to Jena last year.",
+          "answers": [
+            "Ich bin letztes Jahr nach Jena umgezogen.",
+            "Letztes Jahr bin ich nach Jena umgezogen."
+          ],
+          "why": "umziehen is a change of place: sein, and the participle is umgezogen."
+        }
+      ]
+    },
+    {
+      "id": "a2-war-hatte",
+      "title": "war, hatte and past modals",
+      "titleDe": "Präteritum von sein, haben und Modalverben",
+      "text": [
+        "With sein, haben and the modal verbs, German speakers prefer the simple past (Präteritum), even in conversation: Ich war krank, not Ich bin krank gewesen.",
+        "Modal verbs lose their umlaut in the past and add -te: können becomes konnte, müssen becomes musste. möchten has no past form of its own, so use wollte."
+      ],
+      "tables": [
+        {
+          "caption": "Simple past",
+          "head": [
+            "",
+            "sein",
+            "haben",
+            "können",
+            "müssen",
+            "wollen"
+          ],
+          "rows": [
+            [
+              "ich",
+              "war",
+              "hatte",
+              "konnte",
+              "musste",
+              "wollte"
+            ],
+            [
+              "du",
+              "warst",
+              "hattest",
+              "konntest",
+              "musstest",
+              "wolltest"
+            ],
+            [
+              "er / sie / es",
+              "war",
+              "hatte",
+              "konnte",
+              "musste",
+              "wollte"
+            ],
+            [
+              "wir",
+              "waren",
+              "hatten",
+              "konnten",
+              "mussten",
+              "wollten"
+            ],
+            [
+              "ihr",
+              "wart",
+              "hattet",
+              "konntet",
+              "musstet",
+              "wolltet"
+            ],
+            [
+              "sie / Sie",
+              "waren",
+              "hatten",
+              "konnten",
+              "mussten",
+              "wollten"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir waren gestern im Theater.",
+          "en": "We were at the theatre yesterday."
+        },
+        {
+          "de": "Ich hatte keine Lust.",
+          "en": "I didn't feel like it."
+        },
+        {
+          "de": "Als Kind durfte ich nicht fernsehen.",
+          "en": "As a child I wasn't allowed to watch TV."
+        },
+        {
+          "de": "Sie musste am Samstag arbeiten.",
+          "en": "She had to work on Saturday."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich könnte gestern nicht kommen.",
+          "right": "Ich konnte gestern nicht kommen.",
+          "why": "konnte is the past; könnte means could or would be able to."
+        },
+        {
+          "wrong": "Er wart krank.",
+          "right": "Er war krank.",
+          "why": "er/sie/es has no ending: war."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Tut mir leid, ich konnte nicht früher kommen.",
+          "en": "Sorry, I couldn't come any earlier."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-war-hatte-1",
+          "type": "gap",
+          "question": "Gestern ___ ich Fieber. (haben)",
+          "answers": [
+            "hatte"
+          ],
+          "why": "ich hatte."
+        },
+        {
+          "id": "a2-war-hatte-2",
+          "type": "gap",
+          "question": "Wo ___ ihr am Wochenende? (sein)",
+          "answers": [
+            "wart"
+          ],
+          "why": "ihr wart."
+        },
+        {
+          "id": "a2-war-hatte-3",
+          "type": "choice",
+          "question": "Als Kind ___ ich Pilotin werden.",
+          "options": [
+            "wollte",
+            "möchte",
+            "will"
+          ],
+          "answer": "wollte",
+          "why": "Past wish: wollte."
+        },
+        {
+          "id": "a2-war-hatte-4",
+          "type": "choice",
+          "question": "Er war krank und ___ zu Hause bleiben.",
+          "options": [
+            "musste",
+            "müsste",
+            "muss"
+          ],
+          "answer": "musste",
+          "why": "The past of müssen has no umlaut: musste."
+        },
+        {
+          "id": "a2-war-hatte-5",
+          "type": "build",
+          "english": "We couldn't find the hotel.",
+          "answers": [
+            "Wir konnten das Hotel nicht finden."
+          ],
+          "why": "Modal verb in position two, infinitive at the end."
+        },
+        {
+          "id": "a2-war-hatte-6",
+          "type": "build",
+          "english": "We didn't have a computer in the past.",
+          "answers": [
+            "Früher hatten wir keinen Computer.",
+            "Wir hatten früher keinen Computer."
+          ],
+          "why": "hatten is the past of haben."
+        }
+      ]
+    },
+    {
+      "id": "a2-dative",
+      "title": "The dative",
+      "titleDe": "Der Dativ",
+      "text": [
+        "The dative often marks the person who receives something: Ich gebe dem Kind einen Ball. If a sentence has a person and a thing, the person is usually dative and the thing accusative.",
+        "Some verbs always take the dative: helfen, danken, gefallen, gehören, schmecken, passen, antworten.",
+        "In the dative plural the noun adds -n if it doesn't already end in -n or -s: mit den Kindern."
+      ],
+      "tables": [
+        {
+          "caption": "Articles in the dative",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural"
+          ],
+          "rows": [
+            [
+              "the",
+              "dem",
+              "der",
+              "dem",
+              "den + -n"
+            ],
+            [
+              "a / no",
+              "(k)einem",
+              "(k)einer",
+              "(k)einem",
+              "keinen + -n"
+            ]
+          ]
+        },
+        {
+          "caption": "Pronouns",
+          "head": [
+            "Nominative",
+            "Dative"
+          ],
+          "rows": [
+            [
+              "ich, du",
+              "mir, dir"
+            ],
+            [
+              "er, sie, es",
+              "ihm, ihr, ihm"
+            ],
+            [
+              "wir, ihr",
+              "uns, euch"
+            ],
+            [
+              "sie / Sie",
+              "ihnen / Ihnen"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich schenke meiner Mutter Blumen.",
+          "en": "I am giving my mother flowers."
+        },
+        {
+          "de": "Das Fahrrad gehört mir.",
+          "en": "The bike belongs to me."
+        },
+        {
+          "de": "Wie gefällt Ihnen die Stadt?",
+          "en": "How do you like the city?"
+        },
+        {
+          "de": "Wir helfen den Nachbarn.",
+          "en": "We are helping the neighbours."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich helfe dich.",
+          "right": "Ich helfe dir.",
+          "why": "helfen takes the dative."
+        },
+        {
+          "wrong": "mit den Kinder",
+          "right": "mit den Kindern",
+          "why": "The dative plural adds -n."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das gefällt mir sehr gut.",
+          "en": "I like that very much."
+        },
+        {
+          "de": "Können Sie mir helfen?",
+          "en": "Can you help me?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-dative-1",
+          "type": "gap",
+          "question": "Die Suppe schmeckt ___ Kind nicht. (the)",
+          "answers": [
+            "dem"
+          ],
+          "why": "schmecken takes the dative; neuter: dem."
+        },
+        {
+          "id": "a2-dative-2",
+          "type": "gap",
+          "question": "Kannst du ___ bitte helfen? (me)",
+          "answers": [
+            "mir"
+          ],
+          "why": "helfen takes the dative: mir."
+        },
+        {
+          "id": "a2-dative-3",
+          "type": "choice",
+          "question": "Ich zeige ___ Freundin mein Zimmer.",
+          "options": [
+            "meiner",
+            "meine",
+            "meinen"
+          ],
+          "answer": "meiner",
+          "why": "The person is dative; feminine: meiner."
+        },
+        {
+          "id": "a2-dative-4",
+          "type": "choice",
+          "question": "Gehört das Buch ___, Frau Lang?",
+          "options": [
+            "Ihnen",
+            "Sie",
+            "Ihr"
+          ],
+          "answer": "Ihnen",
+          "why": "gehören plus dative; formal: Ihnen."
+        },
+        {
+          "id": "a2-dative-5",
+          "type": "build",
+          "english": "The blue shirt suits you.",
+          "answers": [
+            "Das blaue Hemd steht dir gut."
+          ],
+          "why": "stehen in this sense takes the dative: dir."
+        },
+        {
+          "id": "a2-dative-6",
+          "type": "build",
+          "english": "We thank our guests.",
+          "answers": [
+            "Wir danken unseren Gästen."
+          ],
+          "why": "danken takes the dative; the plural adds -n: Gästen."
+        }
+      ]
+    },
+    {
+      "id": "a2-prepositions",
+      "title": "Prepositions with a fixed case",
+      "titleDe": "Präpositionen mit Akkusativ und Dativ",
+      "text": [
+        "Some prepositions always take the same case. With aus, bei, mit, nach, seit, von and zu you need the dative. With durch, für, gegen, ohne and um you need the accusative.",
+        "Short forms are normal: zum (zu dem), zur (zu der), beim (bei dem), vom (von dem).",
+        "For places, use nach with cities and most countries, zu with people, shops and events: nach Italien, zum Arzt."
+      ],
+      "tables": [
+        {
+          "caption": "Fixed cases",
+          "head": [
+            "Case",
+            "Prepositions"
+          ],
+          "rows": [
+            [
+              "Dative",
+              "aus, bei, mit, nach, seit, von, zu"
+            ],
+            [
+              "Accusative",
+              "durch, für, gegen, ohne, um"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Rad zur Arbeit.",
+          "en": "I cycle to work."
+        },
+        {
+          "de": "Seit einem Monat wohne ich hier.",
+          "en": "I have lived here for a month."
+        },
+        {
+          "de": "Er geht ohne seinen Hund spazieren.",
+          "en": "He goes for a walk without his dog."
+        },
+        {
+          "de": "Sie kommt gerade vom Zahnarzt.",
+          "en": "She has just come from the dentist."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich gehe zu Hause.",
+          "right": "Ich gehe nach Hause.",
+          "why": "nach Hause means movement; zu Hause means being at home."
+        },
+        {
+          "wrong": "mit das Auto",
+          "right": "mit dem Auto",
+          "why": "mit always takes the dative."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich bin bei meinen Eltern.",
+          "en": "I am at my parents' place."
+        },
+        {
+          "de": "Wie komme ich zum Bahnhof?",
+          "en": "How do I get to the station?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-prepositions-1",
+          "type": "gap",
+          "question": "Ich gehe heute ___ Arzt. (zu + dem)",
+          "answers": [
+            "zum"
+          ],
+          "why": "zu plus dem becomes zum."
+        },
+        {
+          "id": "a2-prepositions-2",
+          "type": "gap",
+          "question": "Wir fahren im Juli ___ Portugal.",
+          "answers": [
+            "nach"
+          ],
+          "why": "Countries without an article take nach."
+        },
+        {
+          "id": "a2-prepositions-3",
+          "type": "choice",
+          "question": "Er kommt mit ___ Kollegin.",
+          "options": [
+            "seiner",
+            "seine",
+            "seinen"
+          ],
+          "answer": "seiner",
+          "why": "mit plus dative, feminine: seiner."
+        },
+        {
+          "id": "a2-prepositions-4",
+          "type": "choice",
+          "question": "Das Geschenk ist für ___ Bruder.",
+          "options": [
+            "meinen",
+            "meinem",
+            "mein"
+          ],
+          "answer": "meinen",
+          "why": "für plus accusative, masculine: meinen."
+        },
+        {
+          "id": "a2-prepositions-5",
+          "type": "build",
+          "english": "I have worked at this company for a year.",
+          "answers": [
+            "Seit einem Jahr arbeite ich bei dieser Firma.",
+            "Ich arbeite seit einem Jahr bei dieser Firma."
+          ],
+          "why": "seit and bei both take the dative."
+        },
+        {
+          "id": "a2-prepositions-6",
+          "type": "build",
+          "english": "We are walking through the park to the museum.",
+          "answers": [
+            "Wir laufen durch den Park zum Museum."
+          ],
+          "why": "durch takes the accusative, zu the dative."
+        }
+      ]
+    },
+    {
+      "id": "a2-two-way",
+      "title": "Two-way prepositions",
+      "titleDe": "Wechselpräpositionen",
+      "text": [
+        "Nine prepositions can take the accusative or the dative: in, an, auf, über, unter, vor, hinter, neben and zwischen.",
+        "Ask yourself: wohin (where to)? Then use the accusative. Wo (where)? Then use the dative. So Ich gehe in den Park, but Ich bin im Park.",
+        "Some verb pairs follow the same idea: stellen, legen, hängen (put, accusative) and stehen, liegen, hängen (be, dative)."
+      ],
+      "tables": [
+        {
+          "caption": "wohin or wo?",
+          "head": [
+            "Wohin? (accusative)",
+            "Wo? (dative)"
+          ],
+          "rows": [
+            [
+              "Ich lege das Buch auf den Tisch.",
+              "Das Buch liegt auf dem Tisch."
+            ],
+            [
+              "Er geht in die Küche.",
+              "Er ist in der Küche."
+            ],
+            [
+              "Wir fahren ans Meer.",
+              "Wir sind am Meer."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Häng das Bild bitte an die Wand.",
+          "en": "Please hang the picture on the wall."
+        },
+        {
+          "de": "Das Bild hängt an der Wand.",
+          "en": "The picture is hanging on the wall."
+        },
+        {
+          "de": "Die Katze schläft unter dem Bett.",
+          "en": "The cat is sleeping under the bed."
+        },
+        {
+          "de": "Wir setzen uns ans Fenster.",
+          "en": "We are sitting down by the window."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich bin in die Schule.",
+          "right": "Ich bin in der Schule.",
+          "why": "Location (wo?) takes the dative."
+        },
+        {
+          "wrong": "Ich stelle die Tasse auf dem Tisch.",
+          "right": "Ich stelle die Tasse auf den Tisch.",
+          "why": "Direction (wohin?) takes the accusative."
+        }
+      ],
+      "phrases": [],
+      "exercises": [
+        {
+          "id": "a2-two-way-1",
+          "type": "gap",
+          "question": "Die Lampe steht neben ___ Bett. (the)",
+          "answers": [
+            "dem"
+          ],
+          "why": "Location (wo?), neuter dative: dem."
+        },
+        {
+          "id": "a2-two-way-2",
+          "type": "gap",
+          "question": "Leg die Jacke auf ___ Stuhl. (the)",
+          "answers": [
+            "den"
+          ],
+          "why": "Direction (wohin?), masculine accusative: den."
+        },
+        {
+          "id": "a2-two-way-3",
+          "type": "choice",
+          "question": "Wir gehen heute Abend ___ Kino.",
+          "options": [
+            "ins",
+            "im",
+            "am"
+          ],
+          "answer": "ins",
+          "why": "Wohin? in plus das becomes ins."
+        },
+        {
+          "id": "a2-two-way-4",
+          "type": "choice",
+          "question": "Das Auto steht ___ Garage.",
+          "options": [
+            "in der",
+            "in die",
+            "in den"
+          ],
+          "answer": "in der",
+          "why": "Wo? Feminine dative: in der."
+        },
+        {
+          "id": "a2-two-way-5",
+          "type": "build",
+          "english": "There is a small garden between the houses.",
+          "answers": [
+            "Zwischen den Häusern ist ein kleiner Garten.",
+            "Ein kleiner Garten ist zwischen den Häusern."
+          ],
+          "why": "Location: dative plural, Häusern with -n."
+        },
+        {
+          "id": "a2-two-way-6",
+          "type": "build",
+          "english": "He puts the shoes outside the door.",
+          "answers": [
+            "Er stellt die Schuhe vor die Tür."
+          ],
+          "why": "stellen shows direction, so the accusative: vor die Tür."
+        }
+      ]
+    },
+    {
+      "id": "a2-adjective-endings",
+      "title": "Adjective endings",
+      "titleDe": "Adjektivdeklination",
+      "text": [
+        "An adjective after a noun or sein has no ending: Das Auto ist neu. An adjective before a noun needs one: das neue Auto.",
+        "After der, die, das the ending is -e or -en. It is -e in the nominative singular (all genders) and in the feminine and neuter accusative. Everywhere else it is -en.",
+        "After ein, the adjective has to show the gender when ein doesn't: ein neuer Tisch, ein neues Auto."
+      ],
+      "tables": [
+        {
+          "caption": "After der / die / das",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "der neue",
+              "die neue",
+              "das neue",
+              "die neuen"
+            ],
+            [
+              "Accusative",
+              "den neuen",
+              "die neue",
+              "das neue",
+              "die neuen"
+            ],
+            [
+              "Dative",
+              "dem neuen",
+              "der neuen",
+              "dem neuen",
+              "den neuen"
+            ]
+          ]
+        },
+        {
+          "caption": "After ein / kein / mein",
+          "head": [
+            "",
+            "masculine",
+            "feminine",
+            "neuter",
+            "plural (keine)"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "ein neuer",
+              "eine neue",
+              "ein neues",
+              "keine neuen"
+            ],
+            [
+              "Accusative",
+              "einen neuen",
+              "eine neue",
+              "ein neues",
+              "keine neuen"
+            ],
+            [
+              "Dative",
+              "einem neuen",
+              "einer neuen",
+              "einem neuen",
+              "keinen neuen"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das ist ein guter Vorschlag.",
+          "en": "That is a good suggestion."
+        },
+        {
+          "de": "Ich trage den grauen Anzug.",
+          "en": "I am wearing the grey suit."
+        },
+        {
+          "de": "Sie wohnt in einem kleinen Haus.",
+          "en": "She lives in a small house."
+        },
+        {
+          "de": "Die roten Äpfel sind süß.",
+          "en": "The red apples are sweet."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "ein neue Auto",
+          "right": "ein neues Auto",
+          "why": "ein doesn't show the neuter, so the adjective takes -s."
+        },
+        {
+          "wrong": "mit dem alte Rad",
+          "right": "mit dem alten Rad",
+          "why": "In the dative the ending is always -en after an article."
+        }
+      ],
+      "phrases": [],
+      "exercises": [
+        {
+          "id": "a2-adjective-endings-1",
+          "type": "gap",
+          "question": "Das ist ein schön___ Tag.",
+          "answers": [
+            "er"
+          ],
+          "why": "ein doesn't show the masculine: -er."
+        },
+        {
+          "id": "a2-adjective-endings-2",
+          "type": "gap",
+          "question": "Ich nehme die schwarz___ Schuhe.",
+          "answers": [
+            "en"
+          ],
+          "why": "Plural after die: -en."
+        },
+        {
+          "id": "a2-adjective-endings-3",
+          "type": "choice",
+          "question": "Wir suchen eine ___ Wohnung.",
+          "options": [
+            "größere",
+            "größeren",
+            "größerer"
+          ],
+          "answer": "größere",
+          "why": "Feminine accusative after eine: -e."
+        },
+        {
+          "id": "a2-adjective-endings-4",
+          "type": "choice",
+          "question": "Er kommt mit seinem ___ Auto.",
+          "options": [
+            "neuen",
+            "neue",
+            "neues"
+          ],
+          "answer": "neuen",
+          "why": "Dative after seinem: -en."
+        },
+        {
+          "id": "a2-adjective-endings-5",
+          "type": "build",
+          "english": "She has read an interesting book.",
+          "answers": [
+            "Sie hat ein interessantes Buch gelesen."
+          ],
+          "why": "Neuter after ein: -es."
+        },
+        {
+          "id": "a2-adjective-endings-6",
+          "type": "build",
+          "english": "The young man is helping the old lady.",
+          "answers": [
+            "Der junge Mann hilft der alten Dame."
+          ],
+          "why": "Nominative -e, dative -en."
+        }
+      ]
+    },
+    {
+      "id": "a2-comparison",
+      "title": "Comparing things",
+      "titleDe": "Komparativ und Superlativ",
+      "text": [
+        "To compare, add -er to the adjective: schnell, schneller. Use als for than: Der Zug ist schneller als der Bus. Never use mehr plus an adjective.",
+        "For the superlative use am ...-sten: am schnellsten. Before a noun use der, die, das plus -ste: der schnellste Zug.",
+        "Many short adjectives add an umlaut: alt, älter, am ältesten. For things that are equal, use so ... wie."
+      ],
+      "tables": [
+        {
+          "caption": "Forms",
+          "head": [
+            "Adjective",
+            "Comparative",
+            "Superlative"
+          ],
+          "rows": [
+            [
+              "klein",
+              "kleiner",
+              "am kleinsten"
+            ],
+            [
+              "warm",
+              "wärmer",
+              "am wärmsten"
+            ],
+            [
+              "gut",
+              "besser",
+              "am besten"
+            ],
+            [
+              "viel",
+              "mehr",
+              "am meisten"
+            ],
+            [
+              "gern",
+              "lieber",
+              "am liebsten"
+            ],
+            [
+              "hoch",
+              "höher",
+              "am höchsten"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Bruder ist älter als ich.",
+          "en": "My brother is older than me."
+        },
+        {
+          "de": "Heute ist es so kalt wie gestern.",
+          "en": "Today it is as cold as yesterday."
+        },
+        {
+          "de": "Ich trinke lieber Tee als Kaffee.",
+          "en": "I prefer tea to coffee."
+        },
+        {
+          "de": "Das ist das beste Eis der Stadt.",
+          "en": "That is the best ice cream in the city."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "mehr schön als",
+          "right": "schöner als",
+          "why": "German always adds -er."
+        },
+        {
+          "wrong": "Er ist größer wie ich.",
+          "right": "Er ist größer als ich.",
+          "why": "After a comparative you use als."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Am liebsten esse ich ...",
+          "en": "My favourite food is ..."
+        },
+        {
+          "de": "Das finde ich besser als ...",
+          "en": "I think that's better than ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-comparison-1",
+          "type": "gap",
+          "question": "Der Rhein ist länger ___ die Elbe.",
+          "answers": [
+            "als"
+          ],
+          "why": "Comparative plus als."
+        },
+        {
+          "id": "a2-comparison-2",
+          "type": "gap",
+          "question": "Im Sommer sind die Tage am ___. (lang)",
+          "answers": [
+            "längsten"
+          ],
+          "why": "Superlative with an umlaut: am längsten."
+        },
+        {
+          "id": "a2-comparison-3",
+          "type": "choice",
+          "question": "Mein Zimmer ist so groß ___ deins.",
+          "options": [
+            "wie",
+            "als",
+            "denn"
+          ],
+          "answer": "wie",
+          "why": "so ... wie for equal things."
+        },
+        {
+          "id": "a2-comparison-4",
+          "type": "choice",
+          "question": "Welches Restaurant gefällt dir ___?",
+          "options": [
+            "besser",
+            "guter",
+            "mehr gut"
+          ],
+          "answer": "besser",
+          "why": "gut is irregular: besser."
+        },
+        {
+          "id": "a2-comparison-5",
+          "type": "build",
+          "english": "I am faster by bike than by car.",
+          "answers": [
+            "Mit dem Rad bin ich schneller als mit dem Auto."
+          ],
+          "why": "Comparative -er plus als."
+        },
+        {
+          "id": "a2-comparison-6",
+          "type": "build",
+          "english": "That is the oldest church in the city.",
+          "answers": [
+            "Das ist die älteste Kirche der Stadt."
+          ],
+          "why": "Superlative before a noun: die älteste."
+        }
+      ]
+    },
+    {
+      "id": "a2-weil-dass",
+      "title": "weil and dass",
+      "titleDe": "Nebensätze mit weil und dass",
+      "text": [
+        "weil gives a reason (because) and dass introduces what someone thinks, knows or says (that).",
+        "Both start a subordinate clause, and there the conjugated verb goes to the very end. A comma always separates the two parts.",
+        "If the subordinate clause comes first, the main clause starts with its verb: Weil ich krank bin, bleibe ich zu Hause."
+      ],
+      "tables": [
+        {
+          "caption": "Verb position",
+          "head": [
+            "Main clause",
+            "Conjunction",
+            "middle",
+            "verb"
+          ],
+          "rows": [
+            [
+              "Ich bleibe hier,",
+              "weil",
+              "ich müde",
+              "bin."
+            ],
+            [
+              "Ich glaube,",
+              "dass",
+              "er morgen",
+              "kommt."
+            ],
+            [
+              "Sie sagt,",
+              "dass",
+              "sie das Buch gelesen",
+              "hat."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Er lernt viel, weil er bald eine Prüfung hat.",
+          "en": "He studies a lot because he has an exam soon."
+        },
+        {
+          "de": "Ich finde, dass du recht hast.",
+          "en": "I think that you are right."
+        },
+        {
+          "de": "Es ist schön, dass ihr da seid.",
+          "en": "It's nice that you are here."
+        },
+        {
+          "de": "Weil es regnet, nehmen wir das Auto.",
+          "en": "Because it's raining, we are taking the car."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "..., weil ich habe keine Zeit.",
+          "right": "..., weil ich keine Zeit habe.",
+          "why": "The verb goes to the end after weil."
+        },
+        {
+          "wrong": "Ich glaube, das er kommt.",
+          "right": "Ich glaube, dass er kommt.",
+          "why": "The conjunction is dass with double s."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich denke, dass ...",
+          "en": "I think that ..."
+        },
+        {
+          "de": "Es tut mir leid, dass ...",
+          "en": "I'm sorry that ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-weil-dass-1",
+          "type": "gap",
+          "question": "Ich hoffe, ___ das Wetter gut wird.",
+          "answers": [
+            "dass"
+          ],
+          "why": "After hoffen you need dass (that)."
+        },
+        {
+          "id": "a2-weil-dass-2",
+          "type": "gap",
+          "question": "Wir bleiben zu Hause, ___ es regnet.",
+          "answers": [
+            "weil"
+          ],
+          "why": "This is a reason: weil."
+        },
+        {
+          "id": "a2-weil-dass-3",
+          "type": "choice",
+          "question": "Er kommt nicht, weil er ___.",
+          "options": [
+            "arbeiten muss",
+            "muss arbeiten",
+            "arbeiten müssen"
+          ],
+          "answer": "arbeiten muss",
+          "why": "The conjugated verb goes to the very end."
+        },
+        {
+          "id": "a2-weil-dass-4",
+          "type": "choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            "Ich weiß, dass sie in Rom wohnt.",
+            "Ich weiß, dass sie wohnt in Rom.",
+            "Ich weiß, dass wohnt sie in Rom."
+          ],
+          "answer": "Ich weiß, dass sie in Rom wohnt.",
+          "why": "The verb is last after dass."
+        },
+        {
+          "id": "a2-weil-dass-5",
+          "type": "build",
+          "english": "I am learning German because I work in Vienna.",
+          "answers": [
+            "Ich lerne Deutsch, weil ich in Wien arbeite.",
+            "Weil ich in Wien arbeite, lerne ich Deutsch."
+          ],
+          "why": "Main clause, comma, weil, and the verb at the end."
+        },
+        {
+          "id": "a2-weil-dass-6",
+          "type": "build",
+          "english": "She says that she has no time today.",
+          "answers": [
+            "Sie sagt, dass sie heute keine Zeit hat."
+          ],
+          "why": "hat goes to the end after dass."
+        }
+      ]
+    },
+    {
+      "id": "a2-wenn",
+      "title": "wenn: if and when",
+      "titleDe": "Nebensätze mit wenn",
+      "text": [
+        "wenn means if (a condition) or when/whenever (something that happens regularly or in the future).",
+        "The verb goes to the end of the wenn clause. If the wenn clause comes first, the main clause starts with its verb. You can add dann for emphasis."
+      ],
+      "tables": [
+        {
+          "caption": "Two positions",
+          "head": [
+            "Part 1",
+            "Part 2"
+          ],
+          "rows": [
+            [
+              "Ich rufe dich an,",
+              "wenn ich zu Hause bin."
+            ],
+            [
+              "Wenn ich zu Hause bin,",
+              "rufe ich dich an."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wenn du Zeit hast, komm doch vorbei.",
+          "en": "If you have time, do drop by."
+        },
+        {
+          "de": "Ich höre Musik, wenn ich putze.",
+          "en": "I listen to music when I clean."
+        },
+        {
+          "de": "Wenn es morgen schneit, fahren wir Ski.",
+          "en": "If it snows tomorrow, we'll go skiing."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Wenn ich habe Zeit, ich komme.",
+          "right": "Wenn ich Zeit habe, komme ich.",
+          "why": "Verb at the end, then verb first in the main clause."
+        },
+        {
+          "wrong": "Wann ich Zeit habe, rufe ich an.",
+          "right": "Wenn ich Zeit habe, rufe ich an.",
+          "why": "wann is only for questions about time."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wenn Sie möchten, können wir ...",
+          "en": "If you like, we can ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-wenn-1",
+          "type": "gap",
+          "question": "___ du müde bist, geh ins Bett.",
+          "answers": [
+            "Wenn"
+          ],
+          "why": "A condition: wenn."
+        },
+        {
+          "id": "a2-wenn-2",
+          "type": "gap",
+          "question": "Wenn ich Hunger ___, esse ich einen Apfel. (haben)",
+          "answers": [
+            "habe"
+          ],
+          "why": "The verb goes to the end of the wenn clause."
+        },
+        {
+          "id": "a2-wenn-3",
+          "type": "choice",
+          "question": "Wenn das Wetter gut ist, ___ schwimmen.",
+          "options": [
+            "gehen wir",
+            "wir gehen",
+            "gehen"
+          ],
+          "answer": "gehen wir",
+          "why": "After the wenn clause the main clause starts with the verb."
+        },
+        {
+          "id": "a2-wenn-4",
+          "type": "choice",
+          "question": "___ beginnt der Kurs?",
+          "options": [
+            "Wann",
+            "Wenn",
+            "Als"
+          ],
+          "answer": "Wann",
+          "why": "A question about time: wann."
+        },
+        {
+          "id": "a2-wenn-5",
+          "type": "build",
+          "english": "When I have time, I like to cook.",
+          "answers": [
+            "Wenn ich Zeit habe, koche ich gern.",
+            "Ich koche gern, wenn ich Zeit habe."
+          ],
+          "why": "Verb last, comma, verb first."
+        },
+        {
+          "id": "a2-wenn-6",
+          "type": "build",
+          "english": "Call me if you need help.",
+          "answers": [
+            "Ruf mich an, wenn du Hilfe brauchst.",
+            "Wenn du Hilfe brauchst, ruf mich an."
+          ],
+          "why": "brauchst goes to the end after wenn."
+        }
+      ]
+    },
+    {
+      "id": "a2-reflexive",
+      "title": "Reflexive verbs",
+      "titleDe": "Reflexive Verben",
+      "text": [
+        "Some verbs need a pronoun that points back to the subject: Ich freue mich. The pronoun is part of the verb, so learn it together: sich freuen, sich treffen, sich beeilen.",
+        "The pronoun is normally accusative. It is dative (mir, dir) when there is another object: Ich wasche mir die Hände.",
+        "In a main clause the pronoun stands right after the verb. For er, sie, es, sie and Sie it is always sich."
+      ],
+      "tables": [
+        {
+          "caption": "Pronouns",
+          "head": [
+            "",
+            "accusative",
+            "dative"
+          ],
+          "rows": [
+            [
+              "ich",
+              "mich",
+              "mir"
+            ],
+            [
+              "du",
+              "dich",
+              "dir"
+            ],
+            [
+              "er / sie / es",
+              "sich",
+              "sich"
+            ],
+            [
+              "wir",
+              "uns",
+              "uns"
+            ],
+            [
+              "ihr",
+              "euch",
+              "euch"
+            ],
+            [
+              "sie / Sie",
+              "sich",
+              "sich"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir treffen uns vor dem Kino.",
+          "en": "We are meeting outside the cinema."
+        },
+        {
+          "de": "Ich interessiere mich für Kunst.",
+          "en": "I am interested in art."
+        },
+        {
+          "de": "Putz dir bitte die Zähne!",
+          "en": "Please brush your teeth!"
+        },
+        {
+          "de": "Sie hat sich sehr gefreut.",
+          "en": "She was very pleased."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich freue auf das Wochenende.",
+          "right": "Ich freue mich auf das Wochenende.",
+          "why": "The pronoun can't be left out."
+        },
+        {
+          "wrong": "Ich wasche mich die Hände.",
+          "right": "Ich wasche mir die Hände.",
+          "why": "With another object the pronoun is dative."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich freue mich auf ...",
+          "en": "I am looking forward to ..."
+        },
+        {
+          "de": "Ich interessiere mich für ...",
+          "en": "I am interested in ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-reflexive-1",
+          "type": "gap",
+          "question": "Er fühlt ___ heute nicht gut.",
+          "answers": [
+            "sich"
+          ],
+          "why": "er always takes sich."
+        },
+        {
+          "id": "a2-reflexive-2",
+          "type": "gap",
+          "question": "Freust du ___ auf den Urlaub?",
+          "answers": [
+            "dich"
+          ],
+          "why": "du takes dich in the accusative."
+        },
+        {
+          "id": "a2-reflexive-3",
+          "type": "choice",
+          "question": "Ich ziehe ___ eine warme Jacke an.",
+          "options": [
+            "mir",
+            "mich",
+            "sich"
+          ],
+          "answer": "mir",
+          "why": "There is another object (Jacke), so the pronoun is dative."
+        },
+        {
+          "id": "a2-reflexive-4",
+          "type": "choice",
+          "question": "Wir müssen ___ beeilen.",
+          "options": [
+            "uns",
+            "sich",
+            "euch"
+          ],
+          "answer": "uns",
+          "why": "wir takes uns."
+        },
+        {
+          "id": "a2-reflexive-5",
+          "type": "build",
+          "english": "My parents met on the train.",
+          "answers": [
+            "Meine Eltern haben sich im Zug kennengelernt."
+          ],
+          "why": "sich stands right after haben."
+        },
+        {
+          "id": "a2-reflexive-6",
+          "type": "build",
+          "english": "Are you interested in politics?",
+          "answers": [
+            "Interessierst du dich für Politik?"
+          ],
+          "why": "Verb, subject, pronoun."
+        }
+      ]
+    },
+    {
+      "id": "a2-imperative",
+      "title": "Giving instructions",
+      "titleDe": "Der Imperativ",
+      "text": [
+        "Use the imperative for requests, instructions and tips. It has three forms.",
+        "For du, take the du form and drop du and -st: Komm! Mach! Verbs with a to ä lose the umlaut: Fahr! Verbs with e to i keep the change: Nimm! For ihr, use the ihr form without ihr: Kommt! For Sie, keep Sie after the verb: Kommen Sie!",
+        "bitte, mal and doch make it friendlier. sein is irregular: Sei! Seid! Seien Sie!"
+      ],
+      "tables": [
+        {
+          "caption": "Three forms",
+          "head": [
+            "Infinitive",
+            "du",
+            "ihr",
+            "Sie"
+          ],
+          "rows": [
+            [
+              "kommen",
+              "Komm!",
+              "Kommt!",
+              "Kommen Sie!"
+            ],
+            [
+              "nehmen",
+              "Nimm!",
+              "Nehmt!",
+              "Nehmen Sie!"
+            ],
+            [
+              "fahren",
+              "Fahr!",
+              "Fahrt!",
+              "Fahren Sie!"
+            ],
+            [
+              "anrufen",
+              "Ruf an!",
+              "Ruft an!",
+              "Rufen Sie an!"
+            ],
+            [
+              "sein",
+              "Sei!",
+              "Seid!",
+              "Seien Sie!"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Sei bitte leise!",
+          "en": "Please be quiet!"
+        },
+        {
+          "de": "Nehmen Sie doch Platz.",
+          "en": "Do take a seat."
+        },
+        {
+          "de": "Kinder, räumt euer Zimmer auf!",
+          "en": "Children, tidy your room!"
+        },
+        {
+          "de": "Hilf mir mal kurz.",
+          "en": "Give me a quick hand."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Komm du hier!",
+          "right": "Komm her!",
+          "why": "The du form has no pronoun."
+        },
+        {
+          "wrong": "Nehme den Bus!",
+          "right": "Nimm den Bus!",
+          "why": "Verbs with e to i keep the vowel change and have no -e."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Gehen Sie die nächste Straße rechts.",
+          "en": "Take the next street on the right."
+        },
+        {
+          "de": "Pass auf dich auf!",
+          "en": "Take care of yourself!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-imperative-1",
+          "type": "gap",
+          "question": "___ bitte langsam! (fahren, du)",
+          "answers": [
+            "Fahr"
+          ],
+          "why": "The umlaut disappears: Fahr!"
+        },
+        {
+          "id": "a2-imperative-2",
+          "type": "gap",
+          "question": "___ mir bitte das Buch! (geben, du)",
+          "answers": [
+            "Gib"
+          ],
+          "why": "geben keeps e to i: Gib!"
+        },
+        {
+          "id": "a2-imperative-3",
+          "type": "choice",
+          "question": "Frau Peters, ___ bitte hier!",
+          "options": [
+            "warten Sie",
+            "wartet",
+            "warte"
+          ],
+          "answer": "warten Sie",
+          "why": "Formal: verb plus Sie."
+        },
+        {
+          "id": "a2-imperative-4",
+          "type": "choice",
+          "question": "Tim und Eva, ___ leise!",
+          "options": [
+            "seid",
+            "sei",
+            "sind"
+          ],
+          "answer": "seid",
+          "why": "Two people (ihr): seid."
+        },
+        {
+          "id": "a2-imperative-5",
+          "type": "build",
+          "english": "Please call me tomorrow.",
+          "answers": [
+            "Rufen Sie mich morgen bitte an.",
+            "Rufen Sie mich bitte morgen an."
+          ],
+          "why": "Separable verb: the prefix goes to the end."
+        },
+        {
+          "id": "a2-imperative-6",
+          "type": "build",
+          "english": "Don't forget your umbrella!",
+          "answers": [
+            "Vergiss deinen Regenschirm nicht!"
+          ],
+          "why": "vergessen: du vergisst, so Vergiss!"
+        }
+      ]
+    },
+    {
+      "id": "a2-deshalb-trotzdem",
+      "title": "deshalb and trotzdem",
+      "titleDe": "Hauptsätze mit deshalb und trotzdem",
+      "text": [
+        "deshalb (that's why) shows a result, and trotzdem (anyway, nevertheless) shows something unexpected. darum and deswegen mean the same as deshalb.",
+        "These words are adverbs, not conjunctions. They take position one, so the verb follows at once and the subject comes after it."
+      ],
+      "tables": [
+        {
+          "caption": "Position",
+          "head": [
+            "Clause 1",
+            "1",
+            "2",
+            "rest"
+          ],
+          "rows": [
+            [
+              "Es regnet,",
+              "deshalb",
+              "bleiben",
+              "wir zu Hause."
+            ],
+            [
+              "Es regnet,",
+              "trotzdem",
+              "gehen",
+              "wir spazieren."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich habe Zahnschmerzen, deshalb gehe ich zum Zahnarzt.",
+          "en": "I have toothache, so I'm going to the dentist."
+        },
+        {
+          "de": "Sie ist krank, trotzdem arbeitet sie.",
+          "en": "She is ill, but she is working anyway."
+        },
+        {
+          "de": "Er will abnehmen, darum isst er keine Schokolade.",
+          "en": "He wants to lose weight, so he isn't eating chocolate."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "..., deshalb ich gehe nach Hause.",
+          "right": "..., deshalb gehe ich nach Hause.",
+          "why": "The verb follows deshalb directly."
+        },
+        {
+          "wrong": "Ich bin müde, trotzdem gehe ich ins Bett.",
+          "right": "Ich bin müde, deshalb gehe ich ins Bett.",
+          "why": "Going to bed is the expected result, so use deshalb."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Deshalb schlage ich vor, ...",
+          "en": "That's why I suggest ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-deshalb-trotzdem-1",
+          "type": "gap",
+          "question": "Das Restaurant war voll, ___ sind wir nach Hause gegangen. (result)",
+          "answers": [
+            "deshalb",
+            "darum",
+            "deswegen",
+            "daher",
+            "also"
+          ],
+          "why": "This is a result: deshalb, darum or deswegen."
+        },
+        {
+          "id": "a2-deshalb-trotzdem-2",
+          "type": "gap",
+          "question": "Das Buch ist schwer, ___ lese ich es zu Ende. (unexpected)",
+          "answers": [
+            "trotzdem"
+          ],
+          "why": "This is unexpected: trotzdem."
+        },
+        {
+          "id": "a2-deshalb-trotzdem-3",
+          "type": "choice",
+          "question": "Ich habe kein Geld, deshalb ___ nicht mit.",
+          "options": [
+            "komme ich",
+            "ich komme",
+            "kommen"
+          ],
+          "answer": "komme ich",
+          "why": "The verb comes right after deshalb."
+        },
+        {
+          "id": "a2-deshalb-trotzdem-4",
+          "type": "choice",
+          "question": "Es war sehr kalt, ___ hatte er keine Jacke an.",
+          "options": [
+            "trotzdem",
+            "deshalb",
+            "weil"
+          ],
+          "answer": "trotzdem",
+          "why": "You would expect a jacket, so trotzdem."
+        },
+        {
+          "id": "a2-deshalb-trotzdem-5",
+          "type": "build",
+          "english": "The bus didn't come, so I walked.",
+          "answers": [
+            "Der Bus kam nicht, deshalb bin ich gelaufen."
+          ],
+          "why": "deshalb, then the verb, then the subject."
+        },
+        {
+          "id": "a2-deshalb-trotzdem-6",
+          "type": "build",
+          "english": "He is tired, but he is going to training anyway.",
+          "answers": [
+            "Er ist müde, trotzdem geht er zum Training."
+          ],
+          "why": "trotzdem, then the verb, then the subject."
+        }
+      ]
+    },
+    {
+      "id": "a2-polite-requests",
+      "title": "Polite requests and wishes",
+      "titleDe": "Konjunktiv II: höfliche Bitten und Wünsche",
+      "text": [
+        "könnte, würde, hätte and wäre make requests and wishes softer. Könnten Sie ...? sounds much friendlier than Können Sie ...?",
+        "For most verbs use würde plus the infinitive at the end: Ich würde gern reisen. For sein, haben and the modal verbs use the short forms: wäre, hätte, könnte.",
+        "To give advice, use sollte: Du solltest mehr schlafen."
+      ],
+      "tables": [
+        {
+          "caption": "Forms",
+          "head": [
+            "",
+            "werden",
+            "haben",
+            "sein",
+            "können"
+          ],
+          "rows": [
+            [
+              "ich",
+              "würde",
+              "hätte",
+              "wäre",
+              "könnte"
+            ],
+            [
+              "du",
+              "würdest",
+              "hättest",
+              "wärst",
+              "könntest"
+            ],
+            [
+              "er / sie / es",
+              "würde",
+              "hätte",
+              "wäre",
+              "könnte"
+            ],
+            [
+              "wir",
+              "würden",
+              "hätten",
+              "wären",
+              "könnten"
+            ],
+            [
+              "ihr",
+              "würdet",
+              "hättet",
+              "wärt",
+              "könntet"
+            ],
+            [
+              "sie / Sie",
+              "würden",
+              "hätten",
+              "wären",
+              "könnten"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Könnten Sie mir bitte helfen?",
+          "en": "Could you please help me?"
+        },
+        {
+          "de": "Ich hätte gern ein Stück Kuchen.",
+          "en": "I would like a piece of cake."
+        },
+        {
+          "de": "Ich würde gern ans Meer fahren.",
+          "en": "I would like to go to the seaside."
+        },
+        {
+          "de": "Du solltest zum Arzt gehen.",
+          "en": "You should see a doctor."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ich würde gern haben ein Eis.",
+          "right": "Ich hätte gern ein Eis.",
+          "why": "With haben use the short form hätte."
+        },
+        {
+          "wrong": "Hatten Sie Zeit für mich? (request)",
+          "right": "Hätten Sie Zeit für mich?",
+          "why": "Without the umlaut it is the past tense."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Könnte ich bitte ... haben?",
+          "en": "Could I have ..., please?"
+        },
+        {
+          "de": "Hätten Sie kurz Zeit?",
+          "en": "Would you have a moment?"
+        },
+        {
+          "de": "An deiner Stelle würde ich ...",
+          "en": "If I were you, I would ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-polite-requests-1",
+          "type": "gap",
+          "question": "Ich ___ gern einen Termin am Montag. (haben)",
+          "answers": [
+            "hätte"
+          ],
+          "why": "Polite wish: Ich hätte gern."
+        },
+        {
+          "id": "a2-polite-requests-2",
+          "type": "gap",
+          "question": "___ du mir das Salz geben? (können, polite)",
+          "answers": [
+            "Könntest"
+          ],
+          "why": "du könntest."
+        },
+        {
+          "id": "a2-polite-requests-3",
+          "type": "choice",
+          "question": "Ich ___ gern Spanisch lernen.",
+          "options": [
+            "würde",
+            "hätte",
+            "wäre"
+          ],
+          "answer": "würde",
+          "why": "würde plus infinitive (lernen)."
+        },
+        {
+          "id": "a2-polite-requests-4",
+          "type": "choice",
+          "question": "Du siehst müde aus. Du ___ früher schlafen gehen.",
+          "options": [
+            "solltest",
+            "würdest",
+            "hättest"
+          ],
+          "answer": "solltest",
+          "why": "Advice: sollte."
+        },
+        {
+          "id": "a2-polite-requests-5",
+          "type": "build",
+          "english": "Could you speak a little louder, please?",
+          "answers": [
+            "Könnten Sie bitte etwas lauter sprechen?"
+          ],
+          "why": "Könnten first, infinitive at the end."
+        },
+        {
+          "id": "a2-polite-requests-6",
+          "type": "build",
+          "english": "It would be nice if you came along.",
+          "answers": [
+            "Es wäre schön, wenn du mitkommst.",
+            "Wenn du mitkommst, wäre es schön."
+          ],
+          "why": "wäre expresses a wish."
+        }
+      ]
+    },
+    {
+      "id": "a2-indirect-questions",
+      "title": "Indirect questions",
+      "titleDe": "Indirekte Fragen",
+      "text": [
+        "An indirect question starts with a phrase such as Können Sie mir sagen, ... or Ich weiß nicht, ... It sounds more polite than a direct question.",
+        "Keep the question word (wo, wann, wie ...) and put the verb at the end. For a yes/no question use ob (whether, if)."
+      ],
+      "tables": [
+        {
+          "caption": "Direct and indirect",
+          "head": [
+            "Direct",
+            "Indirect"
+          ],
+          "rows": [
+            [
+              "Wo ist die Bank?",
+              "Wissen Sie, wo die Bank ist?"
+            ],
+            [
+              "Wann fährt der Bus ab?",
+              "Können Sie mir sagen, wann der Bus abfährt?"
+            ],
+            [
+              "Kommt er heute?",
+              "Ich weiß nicht, ob er heute kommt."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Weißt du, wie spät es ist?",
+          "en": "Do you know what time it is?"
+        },
+        {
+          "de": "Ich möchte wissen, ob das Zimmer noch frei ist.",
+          "en": "I would like to know whether the room is still available."
+        },
+        {
+          "de": "Können Sie mir sagen, was das kostet?",
+          "en": "Can you tell me what that costs?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Wissen Sie, wo ist der Bahnhof?",
+          "right": "Wissen Sie, wo der Bahnhof ist?",
+          "why": "The verb goes to the end."
+        },
+        {
+          "wrong": "Ich weiß nicht, wenn er kommt.",
+          "right": "Ich weiß nicht, ob er kommt.",
+          "why": "For whether, use ob, not wenn."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Könnten Sie mir sagen, ...?",
+          "en": "Could you tell me ...?"
+        },
+        {
+          "de": "Ich wollte fragen, ob ...",
+          "en": "I wanted to ask whether ..."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-indirect-questions-1",
+          "type": "gap",
+          "question": "Weißt du, ___ der Supermarkt noch offen ist?",
+          "answers": [
+            "ob"
+          ],
+          "why": "Yes/no question: ob."
+        },
+        {
+          "id": "a2-indirect-questions-2",
+          "type": "gap",
+          "question": "Können Sie mir sagen, ___ der Kurs beginnt? – Um zehn.",
+          "answers": [
+            "wann"
+          ],
+          "why": "The answer is a time: wann."
+        },
+        {
+          "id": "a2-indirect-questions-3",
+          "type": "choice",
+          "question": "Ich weiß nicht, wo ___.",
+          "options": [
+            "mein Schlüssel ist",
+            "ist mein Schlüssel",
+            "mein ist Schlüssel"
+          ],
+          "answer": "mein Schlüssel ist",
+          "why": "The verb goes to the end."
+        },
+        {
+          "id": "a2-indirect-questions-4",
+          "type": "choice",
+          "question": "Er fragt, ___ wir mitkommen.",
+          "options": [
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "answer": "ob",
+          "why": "Reported yes/no question: ob."
+        },
+        {
+          "id": "a2-indirect-questions-5",
+          "type": "build",
+          "english": "Can you tell me where the toilet is?",
+          "answers": [
+            "Können Sie mir sagen, wo die Toilette ist?"
+          ],
+          "why": "Question word after the comma, verb at the end."
+        },
+        {
+          "id": "a2-indirect-questions-6",
+          "type": "build",
+          "english": "I would like to know whether you still have tickets.",
+          "answers": [
+            "Ich möchte wissen, ob Sie noch Karten haben."
+          ],
+          "why": "ob, subject, and the verb at the end."
+        }
+      ]
+    }
+  ]
+}
